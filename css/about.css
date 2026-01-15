@@ -1,0 +1,104 @@
+* {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+
+
+}
+
+body {
+   /* width: 1200px; */
+   /* margin:auto; */
+   background-color: white;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   font-family: "Poppins", sans-serif;
+
+}
+
+.header {
+
+   width: 66%;
+   display: flex;
+   justify-content: space-between;
+   padding: 20px;
+}
+
+.menu {
+
+   display: flex;
+   gap: 20px;
+   align-items: center;
+}
+
+nav {
+   display: flex;
+   gap: 20px;
+}
+
+.logo p {
+   color: orangered;
+   font-size: 20px;
+}
+
+.logo p:hover {
+   cursor: pointer;
+}
+
+nav a {
+   color: grey;
+   text-decoration: none;
+
+}
+
+nav a:hover {
+   color: orangered;
+   text-decoration: underline;
+}
+
+.shopping i {
+   font-size: 18px;
+}
+
+.hamburger {
+   display: none;
+}
+
+@media(max-width:800px) {
+   .nav-bar {
+      display: none;
+   }
+
+   .hamburger {
+      display: block;
+      font-size: 18px;
+   }
+
+}
+
+/* about */
+.title{
+   text-align: center;
+   margin: 40px 0;
+   
+}
+.title h1{
+   font-size: 36px;
+   margin-bottom: 10px;
+   margin-top: 40px;
+}
+.title p{
+   font-size: 18px;
+   color: #777;
+}
+
+.title .title-p{
+   text-align:left;
+   width: 60%;
+   margin: 20px auto;
+   color:#555;
+   font-size: 16px;
+   font-size: 15px;
+}

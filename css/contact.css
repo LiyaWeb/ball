@@ -1,0 +1,121 @@
+* {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+
+}
+
+body {
+   /* width: 1200px; */
+   /* margin:auto; */
+   background-color: white;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   font-family: "Poppins", sans-serif;
+
+}
+
+.header {
+
+   width: 66%;
+   display: flex;
+   justify-content: space-between;
+   padding: 20px;
+}
+
+.menu {
+
+   display: flex;
+   gap: 20px;
+   align-items: center;
+}
+
+nav {
+   display: flex;
+   gap: 20px;
+}
+
+.logo p {
+   color: orangered;
+   font-size: 20px;
+}
+
+.logo p:hover {
+   cursor: pointer;
+}
+
+nav a {
+   color: grey;
+   text-decoration: none;
+
+}
+
+nav a:hover {
+   color: orangered;
+   text-decoration: underline;
+}
+
+.shopping i {
+   font-size: 18px;
+}
+
+.hamburger {
+   display: none;
+}
+
+@media(max-width:800px) {
+   .nav-bar {
+      display: none;
+   }
+
+   .hamburger {
+      display: block;
+      font-size: 18px;
+   }
+
+}
+.active{
+   text-decoration: underline;
+   color: orangered;
+}
+.contact h2 {
+   margin-top: 100px;
+   text-align: center;
+}
+.div{
+   margin-top: 50px;
+}
+input, textarea{
+   width: 400px;
+   padding: 10px;
+   margin-bottom: 15px;
+   border: 1px solid grey;
+   border-radius: 5px;
+   font-size: 16px;
+}
+.contact-div{
+   display: flex;
+   justify-content: center;
+   margin-top: 20px;
+}
+
+.contact-div button{
+   width: 150px;
+   padding: 10px 20px;
+   background-color: white;
+   color: orangered;
+   border:1px solid orangered;
+   font-size: 16px;
+   cursor: pointer;
+   justify-content: center;
+   display: flex;
+
+}
+.contact-div button:hover{
+   background-color: orangered;
+   color: white;
+   cursor: pointer;
+   
+}
